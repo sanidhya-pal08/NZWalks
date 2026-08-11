@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Frontend/Frontend.Client/Frontend.Client.csproj" Id="b0eeaac9-2f59-4e48-bf4d-d5365c2c61cc" />
+  <Project Path="Frontend/Frontend/Frontend.csproj" Id="e48bc34a-e166-472c-9e42-e0f8abd7e034" />
+  <Project Path="NZWalks.API/NZWalks.API.csproj" />
+</Solution>
